@@ -1,13 +1,19 @@
 If something is broken, do not just report it, as it may have already been fixed.  
 Reproduce it on the latest version (i.e. from the official launcher) first.
 
-- [x] [2018/10/20 - Blockland r1991 - r1997](https://forum.blockland.us/index.php?topic=321223.0)
+New CDN (`update.blockland.us`)  
+- [2020/05/22 - Mac support officially dropped](https://forum.blockland.us/index.php?topic=325891.msg10034165#msg10034165), Mac executable no longer updates
+- [ ] [2019/07/13 - Blockland r2000](https://forum.blockland.us/index.php?topic=323839.0)
+  - [x] r2001
+- [ ] [2018/10/20 - Blockland r1991 - r1997](https://forum.blockland.us/index.php?topic=321223.0)
   - [ ] r1991
   - [ ] r1992
   - [ ] r1995
   - [x] r1997
+- [ ] [2018/03/16 - Blockland r1988](https://forum.blockland.us/index.php?topic=317792.0)
+
+Old CDN (`cloud.blockland.us`, old files no longer exist)
 - [x] [2018/03/16 - Blockland r1988](https://forum.blockland.us/index.php?topic=317792.0)
-  - [ ] from the new CDN
 - [x] [2016/09/18 - Blockland r1985 + r1986](https://forum.blockland.us/index.php?topic=302905.0)
 - [ ] [2015/12/23 - Blockland r1984](https://forum.blockland.us/index.php?topic=290045.0)
 - [ ] [2015/12/12 - Blockland r1983](https://forum.blockland.us/index.php?topic=289522.0)
