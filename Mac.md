@@ -12,7 +12,7 @@ New CDN (`update.blockland.us`)
   - [x] r1997
 - [ ] [2018/03/16 - Blockland r1988](https://forum.blockland.us/index.php?topic=317792.0)
 
-Old CDN (`cloud.blockland.us`, old files no longer exist)
+Old CDN (`cloud.blockland.us`)
 - [x] [2018/03/16 - Blockland r1988](https://forum.blockland.us/index.php?topic=317792.0)
 - [x] [2016/09/18 - Blockland r1985 + r1986](https://forum.blockland.us/index.php?topic=302905.0)
 - [ ] [2015/12/23 - Blockland r1984](https://forum.blockland.us/index.php?topic=290045.0)
