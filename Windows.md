@@ -1,13 +1,33 @@
 If something is broken, do not just report it, as it may have already been fixed.  
 Reproduce it on the latest version (i.e. from the official launcher) first.
 
+New CDN (`update.blockland.us`)
+- [x] [2020/05/29 - Blockland r2033](https://forum.blockland.us/index.php?topic=325961.0)
+- [x] [2020/05/20 - Blockland r2023-r2031](https://forum.blockland.us/index.php?topic=325891.0) - Steam-only update
+  - [X] r2023
+  - [X] r2024
+  - [X] r2025
+  - [X] r2026
+  - [X] r2029
+  - [X] r2030
+  - [X] r2031
+- [x] [2020/05/03 - Blockland r2005-r2012](https://forum.blockland.us/index.php?topic=325765.0) - Updates to address [major key compromise](https://forum.blockland.us/index.php?topic=325760.0)
+  - [X] r2005
+  - [X] r2006
+  - [X] r2007
+  - [X] r2009
+  - [X] r2011
+  - [X] r2012
+- [x] [2019/07/13 - Blockland r2000](https://forum.blockland.us/index.php?topic=323839.0)
 - [x] [2018/10/20 - Blockland r1991 - r1997](https://forum.blockland.us/index.php?topic=321223.0)
   - [ ] r1991
   - [x] r1992
   - [ ] r1995
   - [x] r1997
 - [x] [2018/03/16 - Blockland r1988](https://forum.blockland.us/index.php?topic=317792.0)
-  - [x] from the new CDN
+
+Old CDN (`cloud.blockland.us`)
+- [x] [2018/03/16 - Blockland r1988](https://forum.blockland.us/index.php?topic=317792.0)
 - [x] [2016/09/18 - Blockland r1985 + r1986](https://forum.blockland.us/index.php?topic=302905.0)
 - [x] [2015/12/23 - Blockland r1984](https://forum.blockland.us/index.php?topic=290045.0)
 - [ ] [2015/12/12 - Blockland r1983](https://forum.blockland.us/index.php?topic=289522.0)
@@ -40,8 +60,8 @@ Reproduce it on the latest version (i.e. from the official launcher) first.
 - [ ] [2012/08/18 - Blockland r1707](https://forum.blockland.us/index.php?topic=205280.0)
 - [ ] [2012/08/15 - Blockland r1701](https://forum.blockland.us/index.php?topic=204787.0)
 - [ ] [2012/08/09 - Shader Update Released](https://forum.blockland.us/index.php?topic=203515.0)
-- [ ] [2012/01/12 - Blockland / Launcher r1511](https://forum.blockland.us/index.php?topic=181922.0) - Last v20 version
-  - [There were also several Christmas-themed edits to the default Tree brick](http://blockland.us/img/Christmas-Update.html), with the final version being moved into its own add-on
+- [X] [2012/01/12 - Blockland / Launcher r1511](https://forum.blockland.us/index.php?topic=181922.0) - Last v20 version
+  - [There were also several Christmas-themed edits to the default Tree brick](http://blockland.us/img/Christmas-Update.html) prior to this update, with the final version being moved into its own add-on
 - [ ] [2011/11/18 - Blockland r1494](https://forum.blockland.us/index.php?topic=176638.0)
 - [ ] [2011/11/16 - Blockland r1491 - Teledoors](https://forum.blockland.us/index.php?topic=176499.0)
 - [ ] [2011/11/13 - Blockland r1486 - Alt+Tab/Vsync Fix](https://forum.blockland.us/index.php?topic=176190.0)
