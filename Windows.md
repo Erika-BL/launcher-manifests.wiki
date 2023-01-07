@@ -41,7 +41,8 @@ Old CDN (`cloud.blockland.us`)
 - [ ] [2013/12/22 - Blockland r1922](https://forum.blockland.us/index.php?topic=247908.0) - Blockheads Ruin Xmas
 - [ ] [2013/12/19 - Blockland r1918](https://forum.blockland.us/index.php?topic=247576.0)
 - [x] [2013/12/01 - Blockland r1908](https://forum.blockland.us/index.php?topic=247576.0) - Steam features ([source](https://forum.blockland.us/index.php?topic=248554.msg7166677#msg7166677))
-- [x] [2013/05/14 - Blockland r1864](https://forum.blockland.us/index.php?topic=232456.0) (r1865)
+- [ ] [2013/05/14 - Blockland r1864](https://forum.blockland.us/index.php?topic=232456.0)
+  - [X] r1865
 - [ ] [2013/03/11 - Blockland r1855](https://forum.blockland.us/index.php?topic=226927.0)
 - [ ] [2013/03/11 - Blockland r1853](https://forum.blockland.us/index.php?topic=226906.0) - Bots
 - [ ] [2013/02/04 - Blockland r1808](https://forum.blockland.us/index.php?topic=223980.0) - SpeedKart
