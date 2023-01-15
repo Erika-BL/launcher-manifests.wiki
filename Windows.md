@@ -60,7 +60,7 @@ Old CDN (`cloud.blockland.us`)
 - [ ] [2012/08/22 - Blockland r1711](https://forum.blockland.us/index.php?topic=205830.0) - Max Shaders
 - [ ] [2012/08/18 - Blockland r1707](https://forum.blockland.us/index.php?topic=205280.0)
 - [ ] [2012/08/15 - Blockland r1701](https://forum.blockland.us/index.php?topic=204787.0)
-- [ ] [2012/08/09 - Shader Update Released](https://forum.blockland.us/index.php?topic=203515.0)
+- [ ] [2012/08/09 - Shader Update Released](https://forum.blockland.us/index.php?topic=203515.0) - r1682
 - [X] [2012/01/12 - Blockland / Launcher r1511](https://forum.blockland.us/index.php?topic=181922.0) - Last v20 version
   - [There were also several Christmas-themed edits to the default Tree brick](http://blockland.us/img/Christmas-Update.html) prior to this update, with the final version being moved into its own add-on
 - [ ] [2011/11/18 - Blockland r1494](https://forum.blockland.us/index.php?topic=176638.0)
