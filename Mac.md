@@ -17,8 +17,8 @@ Old CDN (`cloud.blockland.us`)
 - [x] [2016/09/18 - Blockland r1985 + r1986](https://forum.blockland.us/index.php?topic=302905.0)
 - [ ] [2015/12/23 - Blockland r1984](https://forum.blockland.us/index.php?topic=290045.0)
 - [ ] [2015/12/12 - Blockland r1983](https://forum.blockland.us/index.php?topic=289522.0)
-- [ ] [2015/12/10 - Blockland r1981](https://forum.blockland.us/index.php?topic=289421.0) - Fast packets
-- [ ] [2015/11/03 - Blockland r1972](https://forum.blockland.us/index.php?topic=287710.0)
+- [ ] [2015/12/10 - Blockland r1981](https://forum.blockland.us/index.php?topic=289421.0)
+- [ ] [2015/11/03 - Blockland r1972](https://forum.blockland.us/index.php?topic=287710.0) - Fast packets
 - [ ] [2015/07/01 - Blockland r1966](https://forum.blockland.us/index.php?topic=281644.0)
 - [ ] [2015/01/16 - Blockland r1959](https://forum.blockland.us/index.php?topic=273444.0) - Brick limit replaced with ghost limit
 - [ ] [2015/01/13 - Blockland r1956](https://forum.blockland.us/index.php?topic=273265.0) - Ghost and datablock limits raised
