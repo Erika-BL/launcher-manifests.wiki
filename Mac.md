@@ -1,7 +1,7 @@
 If something is broken, do not just report it, as it may have already been fixed.  
 Reproduce it on the latest version (i.e. from the official launcher) first.
 
-New CDN (`update.blockland.us`)  
+## New CDN (`update.blockland.us`)  
 - [2020/05/22 - Mac support officially dropped](https://forum.blockland.us/index.php?topic=325891.msg10034165#msg10034165), Mac executable no longer updates
 - [ ] [2019/07/13 - Blockland r2000](https://forum.blockland.us/index.php?topic=323839.0)
   - [x] r2001
@@ -12,7 +12,7 @@ New CDN (`update.blockland.us`)
   - [x] r1997
 - [ ] [2018/03/16 - Blockland r1988](https://forum.blockland.us/index.php?topic=317792.0)
 
-Old CDN (`cloud.blockland.us`)
+## Old CDN (`cloud.blockland.us`)
 - [x] [2018/03/16 - Blockland r1988](https://forum.blockland.us/index.php?topic=317792.0)
 - [x] [2016/09/18 - Blockland r1985 + r1986](https://forum.blockland.us/index.php?topic=302905.0)
 - [ ] [2015/12/23 - Blockland r1984](https://forum.blockland.us/index.php?topic=290045.0)
@@ -27,6 +27,8 @@ Old CDN (`cloud.blockland.us`)
 - [ ] [2013/12/22 - Blockland r1922](https://forum.blockland.us/index.php?topic=247908.0) - Blockheads Ruin Xmas
 - [ ] [2013/12/19 - Blockland r1918](https://forum.blockland.us/index.php?topic=247576.0)
 - [ ] [2013/12/01 - Blockland r1908](https://forum.blockland.us/index.php?topic=247576.0) - Steam features
+
+### Non-Steam builds
 - [ ] [2013/05/14 - Blockland r1864](https://forum.blockland.us/index.php?topic=232456.0)
 - [ ] [2013/03/11 - Blockland r1855](https://forum.blockland.us/index.php?topic=226927.0)
 - [ ] [2013/03/11 - Blockland r1853](https://forum.blockland.us/index.php?topic=226906.0) - Bots
