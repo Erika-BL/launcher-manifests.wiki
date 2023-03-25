@@ -64,7 +64,7 @@ Old CDN (`cloud.blockland.us`)
 - [X] [2012/01/12 - Blockland / Launcher r1511](https://forum.blockland.us/index.php?topic=181922.0) - Last v20 version
 - [ ] [2011/11/18 - Blockland r1494](https://forum.blockland.us/index.php?topic=176638.0)
   - [X] r1497 (Provided by laserwisp)
-  - [ ] [r1502](https://forum.blockland.us/index.php?topic=176638.msg4675273#msg4675273) - 2011/12/17 - [There were several Christmas-themed edits to the default Tree brick](http://blockland.us/img/Christmas-Update.html), with r1511 moving them into its own add-on
+  - [ ] [r1502](https://forum.blockland.us/index.php?topic=176638.msg4675273#msg4675273) - 2011/12/17 - [There were several Christmas-themed edits to the default Tree brick](http://blockland.us/img/Christmas-Update.html), with r1511 moving the final version into its own add-on
 - [ ] [2011/11/16 - Blockland r1491 - Teledoors](https://forum.blockland.us/index.php?topic=176499.0)
 - [ ] [2011/11/13 - Blockland r1486 - Alt+Tab/Vsync Fix](https://forum.blockland.us/index.php?topic=176190.0)
 - [ ] [2011/11/10 - Blockland r1482](https://forum.blockland.us/index.php?topic=175973.0)
