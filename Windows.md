@@ -36,7 +36,7 @@ Old CDN (`cloud.blockland.us`)
 - [ ] [2015/07/01 - Blockland r1966](https://forum.blockland.us/index.php?topic=281644.0)
 - [ ] [2015/01/16 - Blockland r1959](https://forum.blockland.us/index.php?topic=273444.0) - Brick limit replaced with ghost limit
 - [ ] [2015/01/13 - Blockland r1956](https://forum.blockland.us/index.php?topic=273265.0) - Ghost and datablock limits raised
-- [X] [2014/02/10 - Blockland r1931](https://forum.blockland.us/index.php?topic=251607.0)
+- [X] [2014/02/10 - Blockland r1931](https://forum.blockland.us/index.php?topic=251607.0) (Provided by Kenko)
 - [ ] [2014/01/04 - Blockland r1925](https://forum.blockland.us/index.php?topic=249045.0)
 - [ ] [2013/12/22 - Blockland r1922](https://forum.blockland.us/index.php?topic=247908.0) - Blockheads Ruin Xmas
 - [ ] [2013/12/19 - Blockland r1918](https://forum.blockland.us/index.php?topic=247576.0)
@@ -62,8 +62,9 @@ Old CDN (`cloud.blockland.us`)
 - [ ] [2012/08/15 - Blockland r1701](https://forum.blockland.us/index.php?topic=204787.0)
 - [ ] [2012/08/09 - Shader Update Released](https://forum.blockland.us/index.php?topic=203515.0) - r1682
 - [X] [2012/01/12 - Blockland / Launcher r1511](https://forum.blockland.us/index.php?topic=181922.0) - Last v20 version
-  - [There were also several Christmas-themed edits to the default Tree brick](http://blockland.us/img/Christmas-Update.html) prior to this update, with the final version being moved into its own add-on
 - [ ] [2011/11/18 - Blockland r1494](https://forum.blockland.us/index.php?topic=176638.0)
+  - [X] r1497 (Provided by laserwisp)
+  - [ ] [r1502](https://forum.blockland.us/index.php?topic=176638.msg4675273#msg4675273) - 2011/12/17 - [There were several Christmas-themed edits to the default Tree brick](http://blockland.us/img/Christmas-Update.html), with r1511 moving them into its own add-on
 - [ ] [2011/11/16 - Blockland r1491 - Teledoors](https://forum.blockland.us/index.php?topic=176499.0)
 - [ ] [2011/11/13 - Blockland r1486 - Alt+Tab/Vsync Fix](https://forum.blockland.us/index.php?topic=176190.0)
 - [ ] [2011/11/10 - Blockland r1482](https://forum.blockland.us/index.php?topic=175973.0)
