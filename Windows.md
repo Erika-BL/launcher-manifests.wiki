@@ -1,7 +1,7 @@
 If something is broken, do not just report it, as it may have already been fixed.  
 Reproduce it on the latest version (i.e. from the official launcher) first.
 
-New CDN (`update.blockland.us`)
+## New CDN (`update.blockland.us`)
 - [x] [2020/05/29 - Blockland r2033](https://forum.blockland.us/index.php?topic=325961.0)
 - [x] [2020/05/20 - Blockland r2023-r2031](https://forum.blockland.us/index.php?topic=325891.0) - Steam-only update
   - [X] r2023
@@ -30,7 +30,7 @@ New CDN (`update.blockland.us`)
   - [x] r1997
 - [x] [2018/03/16 - Blockland r1988](https://forum.blockland.us/index.php?topic=317792.0)
 
-Old CDN (`cloud.blockland.us`)
+## Old CDN (`cloud.blockland.us`)
 - [x] [2018/03/16 - Blockland r1988](https://forum.blockland.us/index.php?topic=317792.0)
 - [x] [2016/09/18 - Blockland r1985](https://forum.blockland.us/index.php?topic=302905.0)
   - [ ] r1986
@@ -51,7 +51,9 @@ Old CDN (`cloud.blockland.us`)
 - [ ] [2014/01/04 - Blockland r1925](https://forum.blockland.us/index.php?topic=249045.0)
 - [ ] [2013/12/22 - Blockland r1922](https://forum.blockland.us/index.php?topic=247908.0) - Blockheads Ruin Xmas
 - [ ] [2013/12/19 - Blockland r1918](https://forum.blockland.us/index.php?topic=247576.0)
-- [x] [2013/12/01 - Blockland r1908](https://forum.blockland.us/index.php?topic=247576.0) - Steam features ([source](https://forum.blockland.us/index.php?topic=248554.msg7166677#msg7166677))
+- [x] [2013/12/01 - Blockland r1908](https://forum.blockland.us/index.php?topic=246281.0) - Steam features ([source](https://forum.blockland.us/index.php?topic=248554.msg7166677#msg7166677))
+
+### Non-Steam builds
 - [ ] [2013/05/14 - Blockland r1864](https://forum.blockland.us/index.php?topic=232456.0)
   - [X] r1865
 - [ ] [2013/03/11 - Blockland r1855](https://forum.blockland.us/index.php?topic=226927.0)
