@@ -1,6 +1,3 @@
-If something is broken, do not just report it, as it may have already been fixed.  
-Reproduce it on the latest version (i.e. from the official launcher) first.
-
 ## New CDN (`update.blockland.us`)
 - [x] [2020/05/29 - Blockland r2033](https://forum.blockland.us/index.php?topic=325961.0)
 - [x] [2020/05/20 - Blockland r2023-r2031](https://forum.blockland.us/index.php?topic=325891.0) - Steam-only update
@@ -54,6 +51,7 @@ Reproduce it on the latest version (i.e. from the official launcher) first.
 - [x] [2013/12/01 - Blockland r1908](https://forum.blockland.us/index.php?topic=246281.0) - Steam features ([source](https://forum.blockland.us/index.php?topic=248554.msg7166677#msg7166677))
 
 ### Non-Steam builds
+> If you believe you have a Blockland install from October 2011 to June 2013 that hasn't since been launched, **do not launch it** and check its console.log to see which build it is (shown on line 19/20 as "Blockland v## build ####"). If it is a revision we do not have ticked here, or even listed here at all, [please contact us](https://bl.kenko.dev/)!
 - [ ] [2013/05/14 - Blockland r1864](https://forum.blockland.us/index.php?topic=232456.0)
   - [X] [r1865](https://forum.blockland.us/index.php?topic=232456.msg6607610#msg6607610)
 - [ ] [2013/03/11 - Blockland r1855](https://forum.blockland.us/index.php?topic=226927.0)
