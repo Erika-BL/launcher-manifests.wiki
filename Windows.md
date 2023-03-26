@@ -55,7 +55,7 @@ Reproduce it on the latest version (i.e. from the official launcher) first.
 
 ### Non-Steam builds
 - [ ] [2013/05/14 - Blockland r1864](https://forum.blockland.us/index.php?topic=232456.0)
-  - [X] r1865
+  - [X] [r1865](https://forum.blockland.us/index.php?topic=232456.msg6607610#msg6607610)
 - [ ] [2013/03/11 - Blockland r1855](https://forum.blockland.us/index.php?topic=226927.0)
 - [ ] [2013/03/11 - Blockland r1853](https://forum.blockland.us/index.php?topic=226906.0) - Bots
 - [ ] [2013/02/04 - Blockland r1808](https://forum.blockland.us/index.php?topic=223980.0) - SpeedKart
