@@ -65,7 +65,7 @@ Reproduce it on the latest version (i.e. from the official launcher) first.
 - [ ] [2012/10/29 - Blockland r1753](https://forum.blockland.us/index.php?topic=212634.0)
 - [ ] [2012/10/24 - Blockland r1749](https://forum.blockland.us/index.php?topic=212158.0) - Halloween bricks + Legacy Doors
 - [ ] [2012/10/05 - Blockland r1744](https://forum.blockland.us/index.php?topic=210433.0)
-- [ ] [2012/10/04 - Blockland r1741](https://forum.blockland.us/index.php?topic=210380.0) - Greenlight
+- [ ] [2012/10/04 - Blockland r1741](https://forum.blockland.us/index.php?topic=210380.0) - Door bricks + Greenlight
 - [ ] [2012/09/08 - Blockland r1730](https://forum.blockland.us/index.php?topic=207738.0)
 - [ ] [2012/09/05 - Blockland r1728](https://forum.blockland.us/index.php?topic=207435.0) - Minimum shaders
 - [ ] [2012/08/26 - Blockland r1715](https://forum.blockland.us/index.php?topic=206296.0)
